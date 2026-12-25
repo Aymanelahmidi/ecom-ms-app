@@ -1,13 +1,16 @@
 package net.lahmidi.customerservice;
 
+import net.lahmidi.customerservice.config.CustomerConfigParams;
 import net.lahmidi.customerservice.entities.Customer;
 import net.lahmidi.customerservice.repository.CustomerRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 
 @SpringBootApplication
+@EnableConfigurationProperties(CustomerConfigParams.class)
 public class CustomerServiceApplication {
 
     public static void main(String[] args) {
